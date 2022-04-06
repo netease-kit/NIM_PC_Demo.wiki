@@ -25,3 +25,5 @@ https://github.com/netease-kit/NIM_PC_Demo/commit/4ac877901e58e8cf632ed920b21471
 #### 2、适配新的 CEF 接口
 
 像 feature/cef-76 分支一样，适配新的 CEF 接口，删除已经不存在的虚函数。将 CefControl 替换为 CefNativeControl 等（更多请查看提交所有修改）
+
+#### 3、替换 CEF 二进制文件
